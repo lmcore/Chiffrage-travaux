@@ -1,0 +1,130 @@
+{
+  "_metadata": {
+    "description": "Coefficients de localité basés sur les zones Pinel et la tension du marché du BTP 2026",
+    "base_nationale": 1.0,
+    "zones_pinel": {
+      "Abis": {
+        "coefficient": 1.25,
+        "description": "Paris et petite couronne, secteurs les plus tendus"
+      },
+      "A": {
+        "coefficient": 1.18,
+        "description": "Grande couronne parisienne, Côte d'Azur, Genevois français"
+      },
+      "B1": {
+        "coefficient": 1.08,
+        "description": "Grandes agglomérations (>250k hab), métropoles régionales"
+      },
+      "B2": {
+        "coefficient": 1.0,
+        "description": "Villes moyennes (50k-250k hab), zones périurbaines"
+      },
+      "C": {
+        "coefficient": 0.9,
+        "description": "Communes rurales, petites villes, zones détendues"
+      }
+    },
+    "zones_manuelles": {
+      "A": {
+        "coefficient": 1.25,
+        "label": "Zone A - Très cher (tendu, métropoles)"
+      },
+      "B": {
+        "coefficient": 1.0,
+        "label": "Zone B - Standard (villes moyennes)"
+      },
+      "C": {
+        "coefficient": 0.9,
+        "label": "Zone C - Économique (rural, détendu)"
+      }
+    }
+  },
+  "villes": {
+    "Paris": {"zone": "Abis", "coefficient": 1.28, "departement": "75"},
+    "Neuilly-sur-Seine": {"zone": "Abis", "coefficient": 1.30, "departement": "92"},
+    "Boulogne-Billancourt": {"zone": "Abis", "coefficient": 1.25, "departement": "92"},
+    "Levallois-Perret": {"zone": "Abis", "coefficient": 1.27, "departement": "92"},
+    "Saint-Denis": {"zone": "Abis", "coefficient": 1.20, "departement": "93"},
+    "Versailles": {"zone": "Abis", "coefficient": 1.22, "departement": "78"},
+    "Nice": {"zone": "A", "coefficient": 1.22, "departement": "06"},
+    "Cannes": {"zone": "A", "coefficient": 1.25, "departement": "06"},
+    "Antibes": {"zone": "A", "coefficient": 1.20, "departement": "06"},
+    "Monaco-frontière": {"zone": "A", "coefficient": 1.28, "departement": "06"},
+    "Saint-Tropez": {"zone": "A", "coefficient": 1.30, "departement": "83"},
+    "Annecy": {"zone": "A", "coefficient": 1.18, "departement": "74"},
+    "Annemasse": {"zone": "A", "coefficient": 1.20, "departement": "74"},
+    "Thonon-les-Bains": {"zone": "A", "coefficient": 1.15, "departement": "74"},
+    "Ferney-Voltaire": {"zone": "A", "coefficient": 1.22, "departement": "01"},
+    "Lyon": {"zone": "A", "coefficient": 1.15, "departement": "69"},
+    "Marseille": {"zone": "A", "coefficient": 1.10, "departement": "13"},
+    "Aix-en-Provence": {"zone": "A", "coefficient": 1.18, "departement": "13"},
+    "Montpellier": {"zone": "A", "coefficient": 1.10, "departement": "34"},
+    "Toulouse": {"zone": "B1", "coefficient": 1.08, "departement": "31"},
+    "Bordeaux": {"zone": "B1", "coefficient": 1.12, "departement": "33"},
+    "Nantes": {"zone": "B1", "coefficient": 1.08, "departement": "44"},
+    "Rennes": {"zone": "B1", "coefficient": 1.05, "departement": "35"},
+    "Lille": {"zone": "B1", "coefficient": 1.05, "departement": "59"},
+    "Strasbourg": {"zone": "B1", "coefficient": 1.05, "departement": "67"},
+    "Grenoble": {"zone": "B1", "coefficient": 1.08, "departement": "38"},
+    "Chambery": {"zone": "B1", "coefficient": 1.05, "departement": "73"},
+    "Biarritz": {"zone": "B1", "coefficient": 1.15, "departement": "64"},
+    "Bayonne": {"zone": "B1", "coefficient": 1.10, "departement": "64"},
+    "La Rochelle": {"zone": "B1", "coefficient": 1.05, "departement": "17"},
+    "Ajaccio": {"zone": "B1", "coefficient": 1.12, "departement": "2A"},
+    "Bastia": {"zone": "B1", "coefficient": 1.10, "departement": "2B"},
+    "Toulon": {"zone": "B1", "coefficient": 1.05, "departement": "83"},
+    "Avignon": {"zone": "B1", "coefficient": 1.02, "departement": "84"},
+    "Nimes": {"zone": "B1", "coefficient": 1.0, "departement": "30"},
+    "Perpignan": {"zone": "B2", "coefficient": 0.98, "departement": "66"},
+    "Beziers": {"zone": "B2", "coefficient": 0.95, "departement": "34"},
+    "Narbonne": {"zone": "B2", "coefficient": 0.95, "departement": "11"},
+    "Carcassonne": {"zone": "B2", "coefficient": 0.95, "departement": "11"},
+    "Manosque": {"zone": "B2", "coefficient": 1.0, "departement": "04"},
+    "Digne-les-Bains": {"zone": "C", "coefficient": 0.92, "departement": "04"},
+    "Sisteron": {"zone": "C", "coefficient": 0.90, "departement": "04"},
+    "Forcalquier": {"zone": "C", "coefficient": 0.92, "departement": "04"},
+    "Gap": {"zone": "B2", "coefficient": 0.98, "departement": "05"},
+    "Briancon": {"zone": "B2", "coefficient": 1.05, "departement": "05"},
+    "Clermont-Ferrand": {"zone": "B2", "coefficient": 0.98, "departement": "63"},
+    "Saint-Etienne": {"zone": "B2", "coefficient": 0.95, "departement": "42"},
+    "Dijon": {"zone": "B2", "coefficient": 1.0, "departement": "21"},
+    "Besancon": {"zone": "B2", "coefficient": 0.98, "departement": "25"},
+    "Metz": {"zone": "B2", "coefficient": 0.98, "departement": "57"},
+    "Nancy": {"zone": "B2", "coefficient": 0.98, "departement": "54"},
+    "Reims": {"zone": "B2", "coefficient": 1.0, "departement": "51"},
+    "Troyes": {"zone": "B2", "coefficient": 0.95, "departement": "10"},
+    "Orleans": {"zone": "B2", "coefficient": 1.0, "departement": "45"},
+    "Tours": {"zone": "B2", "coefficient": 1.0, "departement": "37"},
+    "Angers": {"zone": "B2", "coefficient": 0.98, "departement": "49"},
+    "Le Mans": {"zone": "B2", "coefficient": 0.95, "departement": "72"},
+    "Caen": {"zone": "B2", "coefficient": 1.0, "departement": "14"},
+    "Rouen": {"zone": "B2", "coefficient": 1.0, "departement": "76"},
+    "Le Havre": {"zone": "B2", "coefficient": 0.98, "departement": "76"},
+    "Amiens": {"zone": "B2", "coefficient": 0.95, "departement": "80"},
+    "Pau": {"zone": "B2", "coefficient": 0.98, "departement": "64"},
+    "Limoges": {"zone": "C", "coefficient": 0.90, "departement": "87"},
+    "Poitiers": {"zone": "B2", "coefficient": 0.95, "departement": "86"},
+    "Brest": {"zone": "B2", "coefficient": 0.95, "departement": "29"},
+    "Quimper": {"zone": "B2", "coefficient": 0.95, "departement": "29"},
+    "Vannes": {"zone": "B2", "coefficient": 0.98, "departement": "56"},
+    "Lorient": {"zone": "B2", "coefficient": 0.95, "departement": "56"},
+    "Saint-Brieuc": {"zone": "C", "coefficient": 0.92, "departement": "22"},
+    "Mulhouse": {"zone": "B2", "coefficient": 0.95, "departement": "68"},
+    "Colmar": {"zone": "B2", "coefficient": 1.0, "departement": "68"},
+    "Valence": {"zone": "B2", "coefficient": 0.98, "departement": "26"},
+    "Montelimar": {"zone": "B2", "coefficient": 0.95, "departement": "26"},
+    "Bourges": {"zone": "C", "coefficient": 0.90, "departement": "18"},
+    "Chateauroux": {"zone": "C", "coefficient": 0.88, "departement": "36"},
+    "Nevers": {"zone": "C", "coefficient": 0.88, "departement": "58"},
+    "Auxerre": {"zone": "C", "coefficient": 0.92, "departement": "89"},
+    "Moulins": {"zone": "C", "coefficient": 0.88, "departement": "03"},
+    "Aurillac": {"zone": "C", "coefficient": 0.88, "departement": "15"},
+    "Mende": {"zone": "C", "coefficient": 0.90, "departement": "48"},
+    "Rodez": {"zone": "C", "coefficient": 0.90, "departement": "12"},
+    "Cahors": {"zone": "C", "coefficient": 0.90, "departement": "46"},
+    "Agen": {"zone": "C", "coefficient": 0.90, "departement": "47"},
+    "Tarbes": {"zone": "C", "coefficient": 0.90, "departement": "65"},
+    "Epinal": {"zone": "C", "coefficient": 0.90, "departement": "88"},
+    "Charleville-Mezieres": {"zone": "C", "coefficient": 0.88, "departement": "08"}
+  }
+}
