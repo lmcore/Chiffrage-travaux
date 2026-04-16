@@ -1,0 +1,129 @@
+{
+  "_metadata": {
+    "annee_reference": 2026,
+    "tva": 0.20,
+    "devise": "EUR",
+    "description": "Référentiel de prix nationaux HT base 1.0 (moyenne nationale). À multiplier par le coefficient de localité.",
+    "niveaux": {
+      "bas": "Matériaux économiques, idéal locatif simple",
+      "moyen": "Standard résidentiel, bon rapport qualité/prix",
+      "haut": "Prestations premium, finitions soignées",
+      "division": "Surcoûts spécifiques à la création de lots (compteurs individuels, cloisons acoustiques, coupe-feu)"
+    },
+    "unites": {
+      "m2": "Mètre carré de surface traitée",
+      "ml": "Mètre linéaire",
+      "u": "Unité (forfait point)",
+      "forfait": "Forfait global",
+      "m3": "Mètre cube",
+      "j": "Journée d'intervention"
+    }
+  },
+  "interieur": {
+    "gros_oeuvre": {
+      "demolition_cloison_legere": {"unite": "m2", "bas": 25, "moyen": 35, "haut": 45, "division": 40, "description": "Dépose cloison placo/carreau de plâtre"},
+      "demolition_mur_porteur": {"unite": "m2", "bas": 180, "moyen": 240, "haut": 320, "division": 280, "description": "Ouverture mur porteur avec IPN (étude BE incluse)"},
+      "creation_cloison_placo": {"unite": "m2", "bas": 55, "moyen": 75, "haut": 95, "division": 110, "description": "Cloison BA13 simple/double peau"},
+      "cloison_acoustique": {"unite": "m2", "bas": 90, "moyen": 120, "haut": 160, "division": 145, "description": "Cloison avec isolation phonique renforcée (SAD)"},
+      "chape_liquide": {"unite": "m2", "bas": 35, "moyen": 45, "haut": 60, "division": 50, "description": "Chape anhydrite/ciment lissée"},
+      "ragréage": {"unite": "m2", "bas": 18, "moyen": 25, "haut": 35, "division": 28, "description": "Ragréage sols autolissant"},
+      "doublage_isolant": {"unite": "m2", "bas": 45, "moyen": 65, "haut": 90, "division": 75, "description": "Doublage laine minérale + BA13"},
+      "plafond_placo": {"unite": "m2", "bas": 45, "moyen": 60, "haut": 85, "division": 75, "description": "Faux plafond BA13 sur ossature"},
+      "plafond_acoustique": {"unite": "m2", "bas": 75, "moyen": 105, "haut": 140, "division": 130, "description": "Plafond acoustique inter-logements"}
+    },
+    "electricite": {
+      "renovation_complete": {"unite": "m2", "bas": 85, "moyen": 115, "haut": 160, "division": 140, "description": "Refonte totale installation NF C 15-100"},
+      "mise_aux_normes_partielle": {"unite": "m2", "bas": 45, "moyen": 65, "haut": 90, "division": 80, "description": "Mise aux normes tableau + points sensibles"},
+      "point_electrique_simple": {"unite": "u", "bas": 65, "moyen": 90, "haut": 130, "division": 110, "description": "Prise ou interrupteur posé"},
+      "tableau_divisionnaire": {"unite": "forfait", "bas": 550, "moyen": 850, "haut": 1200, "division": 1100, "description": "Tableau + disjoncteurs"},
+      "compteur_individuel_elec": {"unite": "forfait", "bas": 1200, "moyen": 1600, "haut": 2200, "division": 1800, "description": "Création compteur Linky individuel (frais Enedis inclus)"},
+      "domotique_base": {"unite": "m2", "bas": 0, "moyen": 25, "haut": 55, "division": 20, "description": "Pré-câblage domotique"},
+      "chauffage_elec_radiateur": {"unite": "u", "bas": 280, "moyen": 450, "haut": 750, "division": 400, "description": "Radiateur inertie fourni posé"}
+    },
+    "plomberie": {
+      "renovation_complete": {"unite": "m2", "bas": 75, "moyen": 100, "haut": 140, "division": 125, "description": "Reprise complète réseaux EC/EF/EU"},
+      "salle_de_bain_complete": {"unite": "forfait", "bas": 3500, "moyen": 6500, "haut": 12000, "division": 7500, "description": "SDB 4m² complète hors carrelage (douche/lavabo/WC)"},
+      "cuisine_alimentation": {"unite": "forfait", "bas": 650, "moyen": 950, "haut": 1400, "division": 1100, "description": "Arrivées/évacuations cuisine"},
+      "wc_suspendu": {"unite": "u", "bas": 650, "moyen": 950, "haut": 1500, "division": 1050, "description": "WC suspendu Geberit posé"},
+      "compteur_eau_individuel": {"unite": "forfait", "bas": 450, "moyen": 650, "haut": 900, "division": 750, "description": "Création compteur eau individuel divisionnaire"},
+      "chauffe_eau": {"unite": "u", "bas": 650, "moyen": 1200, "haut": 2500, "division": 1100, "description": "Ballon ECS posé (thermodynamique HdG)"},
+      "chaudiere_gaz_condensation": {"unite": "forfait", "bas": 3200, "moyen": 4500, "haut": 6500, "division": 4800, "description": "Chaudière condensation + pose"},
+      "pompe_a_chaleur_air_eau": {"unite": "forfait", "bas": 9500, "moyen": 13000, "haut": 18000, "division": 14000, "description": "PAC air/eau avec pose"}
+    },
+    "sols": {
+      "carrelage_standard": {"unite": "m2", "bas": 55, "moyen": 85, "haut": 130, "division": 75, "description": "Carrelage grès cérame fourni posé"},
+      "carrelage_grand_format": {"unite": "m2", "bas": 75, "moyen": 110, "haut": 180, "division": 100, "description": "Carrelage 60x60 ou 80x80"},
+      "parquet_stratifié": {"unite": "m2", "bas": 35, "moyen": 55, "haut": 85, "division": 50, "description": "Sol stratifié fourni posé"},
+      "parquet_contrecollé": {"unite": "m2", "bas": 65, "moyen": 95, "haut": 145, "division": 85, "description": "Parquet contrecollé chêne"},
+      "parquet_massif": {"unite": "m2", "bas": 95, "moyen": 140, "haut": 220, "division": 130, "description": "Parquet massif chêne"},
+      "pvc_lvt": {"unite": "m2", "bas": 28, "moyen": 45, "haut": 75, "division": 40, "description": "Lames PVC clipsables"},
+      "moquette": {"unite": "m2", "bas": 22, "moyen": 38, "haut": 65, "division": 30, "description": "Moquette résidentielle"},
+      "plinthes": {"unite": "ml", "bas": 12, "moyen": 18, "haut": 28, "division": 16, "description": "Plinthes MDF ou bois fournies posées"}
+    },
+    "peinture": {
+      "peinture_murs_standard": {"unite": "m2", "bas": 22, "moyen": 32, "haut": 48, "division": 28, "description": "Préparation + 2 couches acrylique"},
+      "peinture_murs_toile_verre": {"unite": "m2", "bas": 32, "moyen": 45, "haut": 65, "division": 42, "description": "Toile de verre + peinture"},
+      "peinture_plafond": {"unite": "m2", "bas": 22, "moyen": 32, "haut": 48, "division": 28, "description": "Peinture plafond 2 couches"},
+      "peinture_boiseries": {"unite": "ml", "bas": 18, "moyen": 28, "haut": 45, "division": 25, "description": "Peinture boiseries (plinthes, huisseries)"},
+      "enduit_décoratif": {"unite": "m2", "bas": 0, "moyen": 55, "haut": 95, "division": 45, "description": "Stuc/béton ciré/tadelakt"},
+      "papier_peint": {"unite": "m2", "bas": 25, "moyen": 45, "haut": 85, "division": 35, "description": "Papier peint intissé fourni posé"}
+    },
+    "menuiserie": {
+      "porte_interieure": {"unite": "u", "bas": 280, "moyen": 450, "haut": 780, "division": 420, "description": "Bloc-porte fourni posé"},
+      "porte_coupe_feu": {"unite": "u", "bas": 550, "moyen": 750, "haut": 1100, "division": 850, "description": "Porte palière EI30 avec huisserie (obligatoire en division)"},
+      "porte_entree_appartement": {"unite": "u", "bas": 850, "moyen": 1400, "haut": 2500, "division": 1600, "description": "Porte blindée/isolée"},
+      "fenetre_pvc_double_vitrage": {"unite": "u", "bas": 450, "moyen": 650, "haut": 900, "division": 700, "description": "Fenêtre PVC 2 vantaux"},
+      "fenetre_alu_double_vitrage": {"unite": "u", "bas": 750, "moyen": 1100, "haut": 1600, "division": 1200, "description": "Fenêtre aluminium RT2026"},
+      "fenetre_bois": {"unite": "u", "bas": 850, "moyen": 1300, "haut": 2200, "division": 1400, "description": "Fenêtre bois chêne/pin"},
+      "porte_fenetre": {"unite": "u", "bas": 850, "moyen": 1200, "haut": 1900, "division": 1300, "description": "Porte-fenêtre 2 vantaux"},
+      "volet_roulant": {"unite": "u", "bas": 450, "moyen": 650, "haut": 950, "division": 700, "description": "Volet roulant motorisé"},
+      "placard_sur_mesure": {"unite": "ml", "bas": 350, "moyen": 550, "haut": 950, "division": 500, "description": "Placard portes coulissantes"},
+      "cuisine_equipee": {"unite": "ml", "bas": 850, "moyen": 1800, "haut": 4500, "division": 2200, "description": "Cuisine équipée linéaire"},
+      "escalier_bois": {"unite": "forfait", "bas": 2800, "moyen": 4500, "haut": 8500, "division": 5000, "description": "Escalier droit bois"}
+    }
+  },
+  "exterieur": {
+    "terrassement": {
+      "terrassement_m3": {"unite": "m3", "bas": 45, "moyen": 65, "haut": 95, "division": 70, "description": "Déblai/remblai mécanisé terrain normal"},
+      "terrassement_roche": {"unite": "m3", "bas": 120, "moyen": 180, "haut": 260, "division": 200, "description": "Terrassement en terrain rocheux"},
+      "journee_pelle_mecanique": {"unite": "j", "bas": 850, "moyen": 1100, "haut": 1400, "division": 1200, "description": "Journée pelle + chauffeur"},
+      "journee_mini_pelle": {"unite": "j", "bas": 450, "moyen": 600, "haut": 800, "division": 650, "description": "Journée mini-pelle 2.5T"},
+      "evacuation_terre_m3": {"unite": "m3", "bas": 25, "moyen": 38, "haut": 55, "division": 42, "description": "Évacuation et mise en décharge"}
+    },
+    "terrasses": {
+      "terrasse_beton": {"unite": "m2", "bas": 95, "moyen": 130, "haut": 180, "division": 150, "description": "Dalle béton 15cm + finition"},
+      "terrasse_carrelage_exterieur": {"unite": "m2", "bas": 140, "moyen": 195, "haut": 285, "division": 220, "description": "Terrasse carrelée sur plots/chape"},
+      "terrasse_bois_pin_traite": {"unite": "m2", "bas": 95, "moyen": 135, "haut": 180, "division": 150, "description": "Terrasse pin autoclave sur lambourdes"},
+      "terrasse_bois_exotique": {"unite": "m2", "bas": 150, "moyen": 210, "haut": 295, "division": 230, "description": "Terrasse ipé/cumaru"},
+      "terrasse_composite": {"unite": "m2", "bas": 130, "moyen": 185, "haut": 260, "division": 200, "description": "Lames composites sur lambourdes alu"},
+      "pergola_bioclimatique": {"unite": "m2", "bas": 0, "moyen": 550, "haut": 950, "division": 600, "description": "Pergola alu lames orientables"}
+    },
+    "clotures": {
+      "cloture_grillage_rigide": {"unite": "ml", "bas": 65, "moyen": 95, "haut": 140, "division": 110, "description": "Panneaux rigides sur poteaux"},
+      "cloture_bois": {"unite": "ml", "bas": 85, "moyen": 130, "haut": 210, "division": 150, "description": "Palissade bois ajourée ou pleine"},
+      "cloture_maconnee": {"unite": "ml", "bas": 220, "moyen": 320, "haut": 480, "division": 380, "description": "Mur béton enduit + chapeau"},
+      "portail_coulissant_alu": {"unite": "u", "bas": 1800, "moyen": 2800, "haut": 4500, "division": 3200, "description": "Portail alu 3.5m motorisé"},
+      "portail_battant_alu": {"unite": "u", "bas": 1500, "moyen": 2300, "haut": 3800, "division": 2600, "description": "Portail alu 2 vantaux motorisé"},
+      "portillon": {"unite": "u", "bas": 450, "moyen": 750, "haut": 1200, "division": 850, "description": "Portillon alu assorti"}
+    },
+    "vrd": {
+      "raccordement_eau_potable": {"unite": "forfait", "bas": 1800, "moyen": 2800, "haut": 4200, "division": 3500, "description": "Branchement AEP depuis réseau public"},
+      "raccordement_eaux_usees": {"unite": "forfait", "bas": 2200, "moyen": 3500, "haut": 5500, "division": 4200, "description": "Branchement tout-à-l'égout"},
+      "fosse_septique_toutes_eaux": {"unite": "forfait", "bas": 4500, "moyen": 7500, "haut": 11000, "division": 8500, "description": "Fosse + épandage ANC conforme"},
+      "raccordement_electrique": {"unite": "forfait", "bas": 1200, "moyen": 2200, "haut": 3800, "division": 2800, "description": "Branchement ENEDIS (tarif de référence)"},
+      "raccordement_gaz": {"unite": "forfait", "bas": 950, "moyen": 1500, "haut": 2500, "division": 1800, "description": "Branchement GRDF"},
+      "raccordement_fibre": {"unite": "forfait", "bas": 250, "moyen": 450, "haut": 750, "division": 500, "description": "Tirage fibre depuis PBO"},
+      "allee_beton_desactive": {"unite": "m2", "bas": 95, "moyen": 135, "haut": 185, "division": 150, "description": "Allée béton désactivé finition soignée"},
+      "allee_enrobé": {"unite": "m2", "bas": 75, "moyen": 105, "haut": 145, "division": 115, "description": "Allée bitume enrobé à chaud"},
+      "allee_graviers_stabilise": {"unite": "m2", "bas": 28, "moyen": 45, "haut": 75, "division": 50, "description": "Allée graviers + nid d'abeille"},
+      "assainissement_reseau_interne": {"unite": "ml", "bas": 85, "moyen": 125, "haut": 180, "division": 145, "description": "Pose canalisations EU/EV en tranchée"}
+    }
+  },
+  "variables_metier": {
+    "difficulte_acces": {"coefficient_defaut": 0.15, "description": "+15% centre ancien, étages sans ascenseur, ruelles étroites"},
+    "difficulte_acces_extreme": {"coefficient_defaut": 0.25, "description": "+25% accès très difficile (hélicoptère, monte-meuble long)"},
+    "evacuation_gravats_forfait": {"unite": "forfait", "bas": 450, "moyen": 850, "haut": 1500, "division": 1100, "description": "Forfait évacuation complexe (benne + main d'œuvre)"},
+    "marge_securite_defaut": {"coefficient_defaut": 0.10, "description": "10% pour aléas et imprévus chantier"},
+    "etudes_et_honoraires": {"coefficient_defaut": 0.08, "description": "8% architecte/BE/MOE sur travaux significatifs"}
+  }
+}
